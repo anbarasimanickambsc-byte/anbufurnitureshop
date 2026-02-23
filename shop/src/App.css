@@ -1,0 +1,374 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #0b0802;
+  color: white;
+}
+
+.navbar-logo {
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.navbar-links button {
+  margin-left: 10px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.navbar-links button:hover {
+  background: #040317;
+}
+
+.navbar-links .active {
+  background: #151514;
+  color: #e7eaef;
+}
+
+/* HOME PAGE */
+
+.home-container {
+  height: calc(100vh - 56px);
+  background-image: url("https://i.ytimg.com/vi/DQMTRg4Y_bQ/maxresdefault.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.home-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.home-overlay h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.home-overlay p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* GENERAL PAGE CONTAINER */
+
+.page-container {
+  padding: 20px 24px 40px;
+  text-align: center;
+  font-size: 30px;
+   height: calc(100vh - 56px);
+    background-image: url("https://i.ytimg.com/vi/DQMTRg4Y_bQ/maxresdefault.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.page-container1 {
+  padding: 20px 24px 40px;
+  text-align: center;
+  font-size: 30px;
+   height: calc(100vh - 56px);
+}
+
+.page-container2 {
+  padding: 20px 24px 40px;
+  text-align: center;
+  font-size: 30px;
+   height: calc(100vh - 56px);
+  background-image: url("https://th.bing.com/th/id/OIP.Bo1f-KqKI-T9nAG0iOBTVgHaE8?w=268&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.page-container3 {
+  padding: 50px 24px 300px;
+  text-align: center;
+  font-size: 20px;
+   height: calc(100vh - 56px);
+  background-image: url("https://th.bing.com/th/id/OIP.66gN6L2bAzea-tff1lBFuQHaE8?w=190&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  
+}
+.page-container4 {
+  padding: 50px 24px 300px;
+  text-align: center;
+  font-size: 20px;
+   height: calc(100vh - 56px);
+   background-image: url("https://th.bing.com/th/id/OIP.4ihdAEhclpiQtAGwCSERdAHaFj?w=190&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  
+}
+
+/* BUTTONS */
+
+.primary-btn {
+  background: #d0e01e;
+  color: #131314;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-btn:hover {
+  opacity: 0.9;
+}
+
+.secondary-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  opacity: 0.9;
+}
+
+/* PRODUCTS */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  margin-top: 11px;
+  background-color: #0b0b0b; 
+   background-image: url("https://th.bing.com/th/id/OIP.sX6yJMMbDpoBMB9SOmeUSwHaEK?w=222&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+}
+
+.product-card {
+  background: rgb(255, 255, 255);
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin-bottom: 2px;
+  font-size: 30px;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+.product-price {
+  font-weight: 700;
+  margin-bottom: 10px;
+  font-size: 20px;
+
+}
+
+/* CART */
+
+.cart-list {
+  margin-top: 16px;
+  background-color: transparent;
+  
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  margin-bottom: 10px;
+}
+
+.cart-summary {
+  margin-top: 16px;
+  text-align: right;
+  
+}
+
+/* FORMS */
+
+.form {
+  max-width: 400px;
+  background:transparent;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin-top: 30px;
+  margin-left: 400px;
+  margin-right: 100px;
+
+  
+
+  
+}
+
+.form label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 380px;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  animation: popUp 0.6s ease;
+}
+
+@keyframes popUp {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.login-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 25px;
+  opacity: 0.85;
+}
+
+/* Input with icon */
+.input-group {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-group .icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  font-size: 18px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 14px 14px 40px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  box-shadow: 0 0 0 2px #00d2ff;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #00d2ff, #3a7bd5);
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0, 210, 255, 0.6);
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.login-footer span {
+  color: #00d2ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
